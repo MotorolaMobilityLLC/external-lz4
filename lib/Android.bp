@@ -5,8 +5,6 @@ cc_library {
     apex_available: [
         "//apex_available:platform",
         "com.android.adbd",
-        "com.android.art.debug", // from libartbase
-        "com.android.art.release",
     ],
     recovery_available: true,
     vendor_available: true,
